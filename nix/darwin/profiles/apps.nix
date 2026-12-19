@@ -35,6 +35,13 @@
 
     homebrew.masApps = {
       "uBlock Origin Lite" = 6745342698;
+
+      # Preinstalled
+      GarageBand = 682658836;
+      iMovie = 408981434;
+      Keynote = 361285480;
+      Numbers = 361304891;
+      Pages = 361309726;
     };
 
     environment.systemPackages = [ pkgs.mas ];
